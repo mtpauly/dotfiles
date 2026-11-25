@@ -66,7 +66,14 @@ return {
   {
     "sindrets/diffview.nvim",
     config = function()
-      local file_panel_width = vim.o.columns > 280 and 70 or 50
+      local file_panel_width
+      if vim.o.columns < 150 then
+        file_panel_width = 25
+      elseif vim.o.columns < 280 then
+        file_panel_width = 35
+      else
+        file_panel_width = 50
+      end
 
       require('diffview').setup({
         use_icons = false,
