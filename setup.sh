@@ -21,6 +21,7 @@ link $HOME/.dotfiles/.gitconfig $HOME/.gitconfig
 # Config
 link $HOME/.dotfiles/nvim $HOME/.config/nvim
 link $HOME/.dotfiles/tmux $HOME/.config/tmux
+link $HOME/.dotfiles/rex $HOME/.config/rex
 link $HOME/.dotfiles/kitty $HOME/.config/kitty
 link $HOME/.dotfiles/aerospace $HOME/.config/aerospace
 link $HOME/.dotfiles/skhd $HOME/.config/skhd
